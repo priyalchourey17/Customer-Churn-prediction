@@ -27,7 +27,6 @@ We trained a robust *Random Forest Classifier* to identify churn patterns across
 
 ## 🛠️ Tech Stack
 
-*   *Language*: Python 3
+*   *Language*: Python 
 *   *Data Science*: Pandas, NumPy, Scikit-Learn
 *   *Data Visualization*: Matplotlib, Seaborn
-*   *Model Deployment/Caching*: Joblib
